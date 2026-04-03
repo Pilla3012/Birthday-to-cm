@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy Birthday Paila Bharathi 🎉</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: linear-gradient(to top, #ffdde1, #ee9ca7);
+      overflow: hidden;
+    }
+    h1 {
+      margin-top: 100px;
+      font-size: 40px;
+      color: #fff;
+    }
+    p {
+      font-size: 20px;
+      color: #fff;
+    }
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      background: red;
+      border-radius: 50%;
+      animation: float 6s infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-100vh); }
+    }
+  </style>
+</head>
+<body>
+
+<h1>🎉 Happy Birthday Paila Bharathi 🎂</h1>
+<p>Wishing you a day full of happiness, love & surprises! 💖</p>
+
+<!-- Balloons -->
+<div class="balloon" style="left:10%; background:yellow;"></div>
+<div class="balloon" style="left:30%; background:blue; animation-delay:2s;"></div>
+<div class="balloon" style="left:50%; background:green; animation-delay:4s;"></div>
+<div class="balloon" style="left:70%; background:pink; animation-delay:1s;"></div>
+<div class="balloon" style="left:90%; background:orange; animation-delay:3s;"></div>
+
+<!-- Music -->
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
